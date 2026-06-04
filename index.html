@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anima&Core Salento – B&B a Porto Cesareo e Leverano</title>
+  <meta name="description" content="Anima&Core Salento: il tuo rifugio di charme nel cuore del Salento, a 500m dal mare di Porto Cesareo. Giardino privato, ospitalità autentica." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">Anima<span>&</span>Core Salento</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu" id="navMenu">
+        <a href="#struttura" class="nav-link" data-i18n="nav.struttura">La Struttura</a>
+        <a href="#camere" class="nav-link" data-i18n="nav.camere">Le Camere</a>
+        <a href="#servizi" class="nav-link" data-i18n="nav.servizi">Servizi</a>
+        <a href="#prenota" class="nav-link" data-i18n="nav.prenota">Prenota</a>
+      </div>
+      <div class="nav-right">
+        <a href="tel:+393883433463" class="nav-phone">+39 388 343 3463</a>
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="it">IT</button>
+          <span class="lang-sep">|</span>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="hero.jpg" alt="Anima&Core Salento – faraglioni e mare del Salento" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow" data-i18n="hero.eyebrow">Porto Cesareo · Leverano · Salento</p>
+      <h1 class="hero-title" data-i18n="hero.title">Il tuo rifugio<br/>nel cuore del Salento</h1>
+      <p class="hero-subtitle" data-i18n="hero.subtitle">A 500 metri dal mare, tra profumo di ulivi e ospitalità autentica</p>
+      <a href="#prenota" class="btn-primary" data-i18n="hero.cta">Prenota il tuo soggiorno</a>
+    </div>
+    <a href="#struttura" class="hero-scroll-down" aria-label="Scorri">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6"/></svg>
+    </a>
+  </section>
+
+  <!-- LA STRUTTURA -->
+  <section class="section" id="struttura">
+    <div class="container">
+      <div class="section-intro">
+        <p class="section-label" data-i18n="struttura.label">La Struttura</p>
+        <h2 class="section-title" data-i18n="struttura.title">Il vostro piccolo angolo di paradiso</h2>
+        <p class="section-desc" data-i18n="struttura.desc">Benvenuti ad Anima&Core Salento, dove il profumo del mare si mescola alla magia dell'estate pugliese. Un rifugio esclusivo a 500 metri dalla spiaggia di Porto Cesareo, con giardino privato e l'abbraccio caldo di chi ama il Salento come voi.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LE CAMERE -->
+  <section class="section section-alt" id="camere">
+    <div class="container">
+      <div class="section-intro">
+        <p class="section-label" data-i18n="camere.label">Le Camere</p>
+        <h2 class="section-title" data-i18n="camere.title">Due location, un'anima sola</h2>
+        <p class="section-desc" data-i18n="camere.desc">Scegliete il vostro rifugio tra il fresco del mare di Porto Cesareo e l'atmosfera intima di Leverano.</p>
+      </div>
+      <div class="rooms-grid">
+        <article class="room-card">
+          <div class="room-img">
+            <img src="leverano-card.jpg" alt="Alloggio Leverano" />
+          </div>
+          <div class="room-info">
+            <h3 data-i18n="camere.lev.title">Leverano</h3>
+            <p data-i18n="camere.lev.desc">Un ambiente ovattato, senza spigoli. Luci soffuse, tranquillità assoluta e il calore di uno spazio intimo nel cuore del Salento rurale. Ideale per una fuga romantica o un ritiro rigenerante.</p>
+            <ul class="room-details">
+              <li data-i18n="camere.lev.d1">🕯️ Atmosfera intima e romantica</li>
+              <li data-i18n="camere.lev.d2">🌾 Entroterra salentino</li>
+              <li data-i18n="camere.lev.d3">🤫 Massima tranquillità</li>
+              <li data-i18n="camere.lev.d4">📍 Via Canne 8, Leverano</li>
+            </ul>
+            <a href="#prenota" class="btn-secondary" data-i18n="camere.cta">Richiedi disponibilità</a>
+          </div>
+        </article>
+
+        <!-- Foto Leverano -->
+        <div class="carousel-wrapper">
+          <button class="carousel-btn carousel-prev" aria-label="Precedente">&#8249;</button>
+          <div class="room-photos-carousel">
+            <div class="room-photo"><img src="lev6.jpeg" alt="Suite Leverano" loading="lazy" /></div>
+            <div class="room-photo"><img src="lev14.jpeg" alt="Camera Leverano" loading="lazy" /></div>
+            <div class="room-photo"><img src="lev3.jpeg" alt="Camera con cuscini verdi" loading="lazy" /></div>
+            <div class="room-photo"><img src="lev1.jpeg" alt="Camera con archi" loading="lazy" /></div>
+            <div class="room-photo"><img src="lev12.jpeg" alt="Atmosfera romantica" loading="lazy" /></div>
+            <div class="room-photo"><img src="lev10.jpeg" alt="Bagno tropicale" loading="lazy" /></div>
+            <div class="room-photo"><img src="lev5.jpeg" alt="Bagno doppio lavabo" loading="lazy" /></div>
+            <div class="room-photo"><img src="lev8.jpeg" alt="Camera luci calde" loading="lazy" /></div>
+            <div class="room-photo"><img src="lev7.jpeg" alt="Sala da pranzo" loading="lazy" /></div>
+            <div class="room-photo"><img src="lev13.jpeg" alt="Doccia" loading="lazy" /></div>
+            <div class="room-photo"><img src="lev4.jpeg" alt="Angolo relax" loading="lazy" /></div>
+            <div class="room-photo"><img src="lev2.jpeg" alt="Bagno con doccia" loading="lazy" /></div>
+            <div class="room-photo"><img src="lev9.jpeg" alt="Leverano dettaglio" loading="lazy" /></div>
+          </div>
+          <button class="carousel-btn carousel-next" aria-label="Successivo">&#8250;</button>
+        </div>
+
+        <article class="room-card room-card-reverse">
+          <div class="room-img">
+            <img src="facciata-pc.jpg" alt="Facciata Porto Cesareo" />
+          </div>
+          <div class="room-info">
+            <h3 data-i18n="camere.pc.title">Porto Cesareo</h3>
+            <p data-i18n="camere.pc.desc">Il nostro alloggio affacciato sul Salento balneare. A soli 500 metri dalla spiaggia, con giardino privato perfetto per barbecue e serate conviviali. Supermercati, bar e ristoranti entro 200 metri.</p>
+            <ul class="room-details">
+              <li data-i18n="camere.pc.d1">🌊 500m dalla spiaggia</li>
+              <li data-i18n="camere.pc.d2">🌳 Giardino privato 5.000m²</li>
+              <li data-i18n="camere.pc.d3">🛒 Servizi entro 200m</li>
+              <li data-i18n="camere.pc.d4">🔥 Barbecue disponibile</li>
+            </ul>
+            <a href="#prenota" class="btn-secondary" data-i18n="camere.cta">Richiedi disponibilità</a>
+          </div>
+        </article>
+
+        <!-- Foto Porto Cesareo -->
+        <div class="carousel-wrapper">
+          <button class="carousel-btn carousel-prev" aria-label="Precedente">&#8249;</button>
+          <div class="room-photos-carousel">
+            <div class="room-photo"><img src="pc-foto1.jpg" alt="Giardino con Fiat 500" loading="lazy" /></div>
+            <div class="room-photo"><img src="pc-foto2.jpg" alt="Camera matrimoniale" loading="lazy" /></div>
+            <div class="room-photo"><img src="pc-foto3.jpg" alt="Camera twin" loading="lazy" /></div>
+            <div class="room-photo"><img src="pc-foto4.jpg" alt="Camera doppia" loading="lazy" /></div>
+            <div class="room-photo"><img src="pc-foto5.jpg" alt="Zona living" loading="lazy" /></div>
+          </div>
+          <button class="carousel-btn carousel-next" aria-label="Successivo">&#8250;</button>
+        </div>
+
+        <!-- Servizi -->
+        <ul class="services-list" style="margin-top:2rem;">
+          <li class="service-item">
+            <span class="service-icon">⛵</span>
+            <div><h3 data-i18n="servizi.s1.title">Barca 25cc</h3><p data-i18n="servizi.s1.desc">Naviga senza patente lungo la costa salentina e scopri le calette nascoste.</p></div>
+          </li>
+          <li class="service-item">
+            <span class="service-icon">🚣</span>
+            <div><h3 data-i18n="servizi.s2.title">Canoa e Pedalò</h3><p data-i18n="servizi.s2.desc">Divertiti ed esplora le acque trasparenti di Porto Cesareo in totale libertà.</p></div>
+          </li>
+          <li class="service-item">
+            <span class="service-icon">🚲</span>
+            <div><h3 data-i18n="servizi.s3.title">Bici e Auto d'Epoca</h3><p data-i18n="servizi.s3.desc">Scopri l'entroterra e vivi un'atmosfera senza tempo tra borghi e ulivi millenari.</p></div>
+          </li>
+          <li class="service-item">
+            <span class="service-icon">🔥</span>
+            <div><h3 data-i18n="servizi.s4.title">Barbecue sotto le Stelle</h3><p data-i18n="servizi.s4.desc">Serate suggestive e conviviali nel giardino mediterraneo, circondati dalla natura.</p></div>
+          </li>
+          <li class="service-item">
+            <span class="service-icon">📶</span>
+            <div><h3 data-i18n="servizi.s5.title">Wi-Fi Gratuito</h3><p data-i18n="servizi.s5.desc">Connessione veloce inclusa in tutto il soggiorno.</p></div>
+          </li>
+          <li class="service-item">
+            <span class="service-icon">🌿</span>
+            <div><h3 data-i18n="servizi.s6.title">Giardino Mediterraneo</h3><p data-i18n="servizi.s6.desc">5.000 m² di verde per bambini, passeggiate e momenti di pace autentica.</p></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- I DINTORNI -->
+  <section class="section section-alt" id="dintorni">
+    <div class="container">
+      <div class="dintorni-layout">
+        <div class="dintorni-text">
+          <p class="section-label" data-i18n="dintorni.label">I Dintorni</p>
+          <h2 class="section-title" data-i18n="dintorni.title">Viaggio nella Natura Mediterranea</h2>
+          <p data-i18n="dintorni.desc">Il Salento è un tesoro da scoprire. Porto Cesareo, il Parco Naturale Regionale, Lecce barocca, i borghi bianchi e le spiagge incontaminate. Ogni giorno una scoperta diversa, ogni sera un tramonto da ricordare.</p>
+          <ul class="dintorni-list">
+            <li>
+              <span class="dintorni-km">0,5 km</span>
+              <span data-i18n="dintorni.d1">Spiagge di Porto Cesareo</span>
+            </li>
+            <li>
+              <span class="dintorni-km">~15 km</span>
+              <span data-i18n="dintorni.d2">Parco Naturale Regionale Porto Cesareo</span>
+            </li>
+            <li>
+              <span class="dintorni-km">~30 km</span>
+              <span data-i18n="dintorni.d3">Lecce – La Firenze del Sud</span>
+            </li>
+            <li>
+              <span class="dintorni-km">~45 km</span>
+              <span data-i18n="dintorni.d4">Gallipoli e le sue spiagge</span>
+            </li>
+            <li>
+              <span class="dintorni-km">~60 km</span>
+              <span data-i18n="dintorni.d5">Santa Maria di Leuca, capo d'Italia</span>
+            </li>
+          </ul>
+        </div>
+        <div class="dintorni-photos-grid">
+          <div class="dintorni-photo"><img src="leverano-card.jpg" alt="Leverano" loading="lazy" /></div>
+          <div class="dintorni-photo"><img src="din-foto3.jpg" alt="Lecce" loading="lazy" /></div>
+          <div class="dintorni-photo"><img src="din-foto5.jpg" alt="Santa Maria di Leuca" loading="lazy" /></div>
+          <div class="dintorni-photo"><img src="din-foto4.webp" alt="Gallipoli" loading="lazy" /></div>
+          <div class="dintorni-photo"><img src="din-foto1.webp" alt="Porto Cesareo" loading="lazy" /></div>
+          <div class="dintorni-photo"><img src="din-foto2.webp" alt="Parco Porto Cesareo" loading="lazy" /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev">&#8249;</button>
+    <button class="lightbox-next" id="lightboxNext">&#8250;</button>
+    <img src="" alt="" id="lightboxImg" />
+  </div>
+
+  <!-- COME ARRIVARE -->
+  <section class="section section-alt" id="arrivare">
+    <div class="container">
+      <div class="section-intro">
+        <p class="section-label" data-i18n="arrivare.label">Come Arrivare</p>
+        <h2 class="section-title" data-i18n="arrivare.title">Trovaci facilmente</h2>
+      </div>
+      <div class="locations-grid">
+        <div class="location-card">
+          <h3 data-i18n="arrivare.pc.title">Porto Cesareo</h3>
+          <p class="location-address">Via Amerigo Vespucci 117<br/>Porto Cesareo, 73010 (LE)</p>
+          <div class="map-embed">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3050!2d17.8878!3d40.2558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x134757f0!2sVia+Amerigo+Vespucci+117+Porto+Cesareo!5e0!3m2!1sit!2sit!4v1700000000000"
+              width="100%" height="280" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Porto Cesareo map">
+            </iframe>
+          </div>
+          <a href="https://maps.google.com/?q=Via+Amerigo+Vespucci+117+Porto+Cesareo+LE" target="_blank" rel="noopener" class="btn-secondary" data-i18n="arrivare.directions">Ottieni indicazioni</a>
+        </div>
+        <div class="location-card">
+          <h3 data-i18n="arrivare.lev.title">Leverano</h3>
+          <p class="location-address">Via Canne 8<br/>Leverano, 73045 (LE)</p>
+          <div class="map-embed">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3050!2d17.9931!3d40.2853!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x!2sVia+Canne+8+Leverano!5e0!3m2!1sit!2sit!4v1700000000001"
+              width="100%" height="280" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Leverano map">
+            </iframe>
+          </div>
+          <a href="https://maps.google.com/?q=Via+Canne+8+Leverano+LE" target="_blank" rel="noopener" class="btn-secondary" data-i18n="arrivare.directions">Ottieni indicazioni</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PER PRENOTARE -->
+  <section class="section prenota-section" id="prenota">
+    <div class="container">
+      <div class="prenota-layout">
+        <div class="prenota-info">
+          <p class="section-label" data-i18n="prenota.label">Per Prenotare</p>
+          <h2 class="section-title" data-i18n="prenota.title">Inizia la tua vacanza in Salento</h2>
+          <p data-i18n="prenota.desc">Contattaci per verificare la disponibilità e ricevere il miglior prezzo diretto. Rispondiamo entro poche ore.</p>
+          <div class="contact-links">
+            <a href="https://wa.me/393883433463" target="_blank" rel="noopener" class="contact-link contact-link-wa">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </a>
+            <a href="tel:+393883433463" class="contact-link contact-link-tel">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.82 19.79 19.79 0 011.07 3.1 2 2 0 013.07 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              +39 388 343 3463
+            </a>
+            <a href="mailto:DeCarlo.Andrea@yahoo.com" class="contact-link contact-link-email">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              DeCarlo.Andrea@yahoo.com
+            </a>
+            <a href="https://instagram.com/anima_e_core_by_ad" target="_blank" rel="noopener" class="contact-link contact-link-ig">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              @anima_e_core_by_ad
+            </a>
+          </div>
+        </div>
+        <div class="prenota-form">
+          <form id="contactForm" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label for="nome" data-i18n="form.nome">Nome e Cognome</label>
+              <input type="text" id="nome" name="nome" required placeholder="Mario Rossi" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="mario@email.com" />
+            </div>
+            <div class="form-group">
+              <label for="telefono" data-i18n="form.telefono">Telefono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="+39 333 000 0000" />
+            </div>
+            <div class="form-group">
+              <label for="location" data-i18n="form.location">Struttura di interesse</label>
+              <select id="location" name="location">
+                <option value="" data-i18n="form.location.choose">Scegli...</option>
+                <option value="porto-cesareo" data-i18n="form.location.pc">Porto Cesareo</option>
+                <option value="leverano" data-i18n="form.location.lev">Leverano</option>
+                <option value="entrambe" data-i18n="form.location.both">Entrambe</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="messaggio" data-i18n="form.messaggio">Messaggio</label>
+              <textarea id="messaggio" name="messaggio" rows="4" placeholder="Date di soggiorno, numero di persone..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full" data-i18n="form.invia">Invia Richiesta</button>
+            <p class="form-note" data-i18n="form.note">Risponderemo entro 24 ore.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="section">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-icon">
+            <img src="feature-mare.jpg" alt="Mare di Porto Cesareo" />
+          </div>
+          <h3 data-i18n="struttura.f1.title">A 500m dal Mare</h3>
+          <p data-i18n="struttura.f1.desc">Porto Cesareo e le sue acque cristalline sono a pochi passi da voi.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <img src="feature-giardino-reale.jpg" alt="Giardino mediterraneo" />
+          </div>
+          <h3 data-i18n="struttura.f2.title">Giardino Privato</h3>
+          <p data-i18n="struttura.f2.desc">5.000 m² di giardino mediterraneo, ideale per bambini e barbecue sotto le stelle.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <img src="feature-wifi-new.png" alt="Wi-Fi gratuito" />
+          </div>
+          <h3 data-i18n="struttura.f3.title">Wi-Fi Gratuito</h3>
+          <p data-i18n="struttura.f3.desc">Connessione internet inclusa in tutto l'alloggio.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <img src="feature-multilingue.png" alt="Accoglienza multilingue" />
+          </div>
+          <h3 data-i18n="struttura.f4.title">Accoglienza Multilingue</h3>
+          <p data-i18n="struttura.f4.desc">Parliamo italiano, inglese e vi accogliamo come di casa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-logo">Anima<span>&</span>Core Salento</p>
+          <p data-i18n="footer.tagline">Il tuo rifugio nel cuore del Salento</p>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.navigate">Naviga</h4>
+          <a href="#struttura" data-i18n="nav.struttura">La Struttura</a>
+          <a href="#camere" data-i18n="nav.camere">Le Camere</a>
+          <a href="#servizi" data-i18n="nav.servizi">Servizi</a>
+          <a href="#prenota" data-i18n="nav.prenota">Prenota</a>
+        </div>
+        <div class="footer-contacts">
+          <h4 data-i18n="footer.contacts">Contatti</h4>
+          <p>+39 388 343 3463</p>
+          <p>DeCarlo.Andrea@yahoo.com</p>
+          <p>@anima_e_core_by_ad</p>
+        </div>
+        <div class="footer-addresses">
+          <h4 data-i18n="footer.addresses">Dove Siamo</h4>
+          <p>Via Amerigo Vespucci 117<br/>Porto Cesareo, 73010 (LE)</p>
+          <p>Via Canne 8<br/>Leverano, 73045 (LE)</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Anima&Core Salento. <span data-i18n="footer.rights">Tutti i diritti riservati.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Audio intro -->
+  <audio id="introAudio" src="audio-intro.mpeg" preload="auto" loop></audio>
+
+  <!-- Overlay benvenuto -->
+  <div class="welcome-overlay" id="welcomeOverlay">
+    <div class="welcome-box">
+      <p class="welcome-label">Porto Cesareo · Leverano · Salento</p>
+      <h2 class="welcome-title">Anima<span>&</span>Core Salento</h2>
+      <p class="welcome-sub">Il tuo rifugio nel cuore del Salento</p>
+      <button class="welcome-btn" id="welcomeBtn">Entra nel sito ›</button>
+    </div>
+  </div>
+
+  <!-- Social FABs -->
+  <div class="social-fabs">
+    <a href="https://wa.me/393883433463" target="_blank" rel="noopener" class="social-fab fab-wa" aria-label="WhatsApp">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+    <a href="https://www.instagram.com/andecarlo?igsh=MTJoOHVteDV0ZXB4Zw==" target="_blank" rel="noopener" class="social-fab fab-ig" aria-label="Instagram">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+    </a>
+    <a href="https://www.facebook.com" target="_blank" rel="noopener" class="social-fab fab-fb" aria-label="Facebook">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+    </a>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
